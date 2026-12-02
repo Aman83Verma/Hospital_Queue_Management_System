@@ -664,7 +664,7 @@ npm install
 
 ---
 
-## 👀 Overview Diagram of Project
+## 👀 OverView Diagram of Hospital Queue Management System
 
 [![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/aman83verma/hospital_queue_management_system?utm_source=readme&utm_medium=badge)
 
